@@ -1,6 +1,8 @@
 # Baccarat Rouge 540: Write the Home Recipe — Akun 3
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![Baccarat Rouge 540: Write the Home Recipe](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![Baccarat Rouge 540: Write the Home Recipe rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/fagamers1234-alt/baccarat-recipe-akun3/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![Baccarat Rouge 540: Write the Home Recipe reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/fagamers1234-alt/baccarat-recipe-akun3/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
 Entry for the make.fun bounty **"Baccarat Rouge 540: Write the Home Recipe"** ($2, closes 13 Dec 2026 19:10 WIB).
 
